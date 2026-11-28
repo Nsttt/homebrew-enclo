@@ -80,4 +80,5 @@ directory to the Trash as well.
 - Apple Silicon Macs only. There is no Linux package yet.
 - The guest is Alpine Linux. Files and installed packages stay between
   commands, and processes do not.
-- The release was built, installed and run on one Mac so far.
+- The release has been installed and run on two Macs so far, an M1 Max and
+  an M4 Max, both with macOS 27.
