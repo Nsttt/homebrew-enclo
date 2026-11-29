@@ -78,7 +78,12 @@ directory to the Trash as well.
 ## Limits
 
 - Apple Silicon Macs only. There is no Linux package yet.
-- The guest is Alpine Linux. Files and installed packages stay between
-  commands, and processes do not.
-- The release has been installed and run on two Macs so far, an M1 Max and
-  an M4 Max, both with macOS 27.
+- The guest is Alpine Linux, with musl, so binaries built for glibc do not
+  run as they are. Docker and other container runtimes do not work inside a
+  sandbox.
+- A sandbox stays up between commands and shuts down after 15 minutes with
+  no command running. Files and installed packages always stay, and
+  background processes stay while it is up.
+- Release 0.1.0 has been installed and run on two Macs, an M1 Max and an M4
+  Max, both with macOS 27. Release 0.2.0 has been tested from its tarball on
+  the M1 Max, and not yet through `brew upgrade`.

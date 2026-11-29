@@ -1,6 +1,6 @@
 cask "enclo" do
-  version "0.1.0"
-  sha256 "fa7edc5934c0226ab16b4155229f2fb66beae077cd31787b1ee778db5e5d29b5"
+  version "0.2.0"
+  sha256 "3080a57bbc35b66084a0fd8d6f8442d53cf42ec8653476f6228d5a87e386d92b"
 
   url "https://github.com/Nsttt/homebrew-enclo/releases/download/v#{version}/enclo-#{version}-darwin-arm64.tar.gz"
   name "Enclo"
@@ -22,7 +22,7 @@ cask "enclo" do
         args: ["-dr", "com.apple.quarantine", "{{staged_path}}/enclo-{{version}}-darwin-arm64"]
     # The guest's Alpine root image and the disk every sandbox starts from.
     # The release holds neither: Alpine comes from Alpine, checked against a
-    # pinned checksum, and the disk is an 8 GiB sparse file.
+    # pinned checksum, and the disk is a 64 GiB sparse file.
     run "{{staged_path}}/enclo-{{version}}-darwin-arm64/libexec/enclo/mkimage.sh",
         args:           ["all",
                          "{{HOMEBREW_PREFIX}}/opt/erofs-utils/bin/mkfs.erofs",
