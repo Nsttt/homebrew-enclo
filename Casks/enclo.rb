@@ -1,6 +1,6 @@
 cask "enclo" do
-  version "0.4.0"
-  sha256 "6d4f964578aa7ddaf63084df87852b753633e7a13aa7b48e66dd5046f3b4466b"
+  version "0.5.1"
+  sha256 "813e0c68dfcffbe17ef978e74dedc44d2b0d6ce934b870d3b8e58eaf3dfad80f"
 
   url "https://github.com/Nsttt/homebrew-enclo/releases/download/v#{version}/enclo-#{version}-darwin-arm64.tar.gz"
   name "Enclo"
